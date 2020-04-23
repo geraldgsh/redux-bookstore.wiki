@@ -6,7 +6,7 @@ and two presentational components: `App` and `Book`.
 
 ## Requirements
 
-1. Prepare the directory structure
+### 1. Prepare the directory structure
 ##### Create a `components` directory in the `src` folder for all the presentational components.
 ##### Create a `containers` directory in the `src` folder for all the container components.
 ##### Create a `actions` directory with the `index.js` file where you'll define all the Redux actions.
