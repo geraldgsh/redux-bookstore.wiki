@@ -90,63 +90,7 @@ To https://github.com/geraldgsh/redux-bookstore.git
 Branch 'development' set up to track remote branch 'development' from 'origin'.
 ```
 
-### 5. Initiate NPM 
-
-```
-$ npm init -y
-Wrote to /mnt/d/Google_Drive/Microverse/6.React/redux-bookstore/package.json:
-
-{
-  "name": "redux-bookstore",
-  "version": "0.1.0",
-  "private": true,
-  "dependencies": {
-    "@testing-library/jest-dom": "^4.2.4",
-    "@testing-library/react": "^9.3.2",
-    "@testing-library/user-event": "^7.1.2",
-    "react": "^16.13.1",
-    "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "description": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
-  "main": "index.js",
-  "devDependencies": {},
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/geraldgsh/redux-bookstore.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/geraldgsh/redux-bookstore/issues"
-  },
-  "homepage": "https://github.com/geraldgsh/redux-bookstore#readme"
-}
-```
-
-### 6. Install packages
+### 5. Install packages
 
 ```
 $ npm install prop-types react react-dom react-redux react-scripts redux --save
@@ -166,7 +110,7 @@ added 269 packages from 137 contributors, removed 164 packages, updated 1357 pac
 found 0 vulnerabilities
 ```
 
-### 7. Install Eslint
+### 6. Install Eslint
 
 ```
 $ npm install eslint eslint-config-airbnb --save-dev
@@ -181,7 +125,7 @@ added 2 packages from 3 contributors, removed 7 packages, updated 4 packages and
 found 0 vulnerabilities
 ```
 
-### 8. Initiate ESLint
+### 7. Initiate ESLint
 
 ```
 $ eslint --init
@@ -216,11 +160,11 @@ found 0 vulnerabilities
 Successfully created .eslintrc.json file in /gamestore
 ```
 
-### 9. Add Linter files
+### 8. Add Linter files
 
 Copy [files](https://github.com/microverseinc/linters-config/tree/master/react-redux) into root folder
 
-### 10. Heroku Setup
+### 9. Heroku Setup
 
 ```
 $ heroku login
