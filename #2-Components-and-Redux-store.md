@@ -45,7 +45,7 @@ redux-bookstore
 
 ##### It should only wrap `BooksList` and `BooksForm` in a `div` selector and display it.
 
-```
+```js
 ./src/App.js
 
 import React from 'react';
@@ -67,7 +67,7 @@ export default App;
 ```
 ##### Attach this component to render the function in the main `index.js` file.
 
-```
+```js
 ./src/index.js
 
 import React from 'react';
@@ -88,7 +88,7 @@ ReactDOM.render(
 ##### Each row should contain Book ID, title and category.
 ##### It should connect to the Redux store and fetch the books from the state.
 
-```
+```js
 src/components/BookList.js
 
 import React from 'react';
@@ -134,7 +134,7 @@ export default connect(mapStateToProps)(BookList);
 ##### It should accept a book object as a prop.
 ##### It should represent a single row in the Books table.
 
-```
+```js
 src/components/Books.js
 
 import React from 'react';
@@ -163,7 +163,7 @@ export default Books;
 ##### It should render a very simple form for adding books. The form should contain a book title input, a select box with categories and a submit button.
 ##### Define a constant with a collection containing the book categories: `["Action", "Biography", "History", "Horror", "Kids", "Learning", "Sci-Fi"]`.
 
-```
+```js
 src/components/BooksForm.js
 
 import React from 'react';
@@ -198,7 +198,7 @@ export default BooksForm;
 ### 6. Define the Redux actions and reducers
 ##### Implement the `books.js` reducer with `CREATE_BOOK` and `REMOVE_BOOK` actions. Remember, your state can not be mutated!
 
-```
+```js
 src/reducers/books.js 
 
 import { CREATE_BOOK, REMOVE_BOOK } from '../actions/index';
@@ -219,7 +219,7 @@ export default bookReducer;
 
 ##### Define the `CREATE_BOOK` and `REMOVE_BOOK` actions in `actions/index.js`. They should accept a `book` object as an argument.
 
-```
+```js
 src/actions/index.js
 
 const CREATE_BOOK = 'CREATE_BOOK';
@@ -245,7 +245,7 @@ export {
 ##### Each book in the initial state should have a unique ID. However, we'll cheat here and implement that functionality by using the `Math.random` function.
 ##### Render the `<App/>` component wrapped in `<Provider>` and pass the store down to the components.
 
-```
+```js
 src/index.js 
 
 import React from 'react';
