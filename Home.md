@@ -11,3 +11,4 @@ Welcome to the redux-bookstore wiki!
 References;<br>
 
 1. [csstricks](https://css-tricks.com/learning-react-redux/)
+2. [medium](https://medium.com/javascript-in-plain-english/the-only-introduction-to-redux-and-react-redux-youll-ever-need-8ce5da9e53c6)
