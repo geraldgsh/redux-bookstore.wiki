@@ -4,6 +4,8 @@ Welcome to the redux-bookstore wiki!
 
 ![](https://css-tricks.com/wp-content/uploads/2016/03/redux-article-3-03.svg)
 
+![](https://miro.medium.com/max/1400/1*QxZJEXWhsS-YuG5SZsRgjA.png)
+
 References;<br>
 
 1. [csstricks](https://css-tricks.com/learning-react-redux/)
