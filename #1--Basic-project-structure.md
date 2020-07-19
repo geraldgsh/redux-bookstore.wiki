@@ -42,11 +42,57 @@ redux-bookstore
 └── src
     ├── index.js
     ├── index.css
-    ├── 
-    ├── 
-    ├── 
-    ├── 
     └── 
+```
+
+Final file structure;
+
+```
+redux-bookstore
+├── build
+│   ├── favicon.ico
+│   ├── logo192.png
+│   ├── logo512.png
+│   └── manifest.json
+├── node_modules
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   └── manifest.json
+├── src
+│   ├── actions
+│   │   └── index.js	
+│   ├── assets
+│   │   ├── css
+│   │   │   ├── App.css
+│   │   │   ├── BookForm.css
+│   │   │   ├── BookList.css
+│   │   │   ├── CategoryFilter.css
+│   │   │   └── index.css 
+│   │   └── images
+│   │       ├── logo.svg
+│   │       └── screenshot.JPG
+│   ├── components
+│   │   ├── Books.js
+│   │   └── CategoryFilter.js
+│   ├── constants
+│   │   └── categories.js
+│   ├── containers
+│   │   ├── BookList.js
+│   │   └── BookForm.js
+│   ├── reducers
+│   │   ├── books.js
+│   │   ├── filter.js
+│   │   └── index.js
+│   ├── App.js
+│   ├── index.js
+│   ├── service.Worker.js
+│   └── setupTest.js
+│
+├── .eslintrc.json
+├── .gitignore
+├── .stickler.yml
+└── README.md
 ```
 
 ### 4. Create new Git branch: development and set as default branch
